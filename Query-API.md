@@ -1,0 +1,67 @@
+## Query API
+
+The tool provides a pseudo-api with query parameters that allow manipulation of the page elements so that you can share
+a search you made or implement a linked custom search from your own site/tool.
+
+### Channel page
+
+The following parameter(s) will work with just the channel page `/youtube-geofind/`
+
+| Parameter | Accepted values |
+| :---: | :--- |
+| channels | string, comma separated list of channel names or ids <br> e.g. <br>`UChirEOpgFCupRAk5etXqPaA` <br>`vicenews,UChirEOpgFCupRAk5etXqPaA,thesamlivecast` |
+
+Example(s)
+
+- https://mattw.io/youtube-geofind/?channels=GP4YOU&doSearch=true
+
+### Location & Topic pages
+
+The following parameter(s) are shared by both the location `/youtube-geofind/location` and
+topic `/youtube-geofind/topic` pages.
+
+| Parameter | Accepted values |
+| :---: | :--- |
+| keywords | string, keywords exactly like you could put into YouTube search |
+| sort | string, may only be one of the specified values that show in the select box in the page. otherwise the select box will become blank <br> One of these only: `date, relevance, viewCount, rating` |
+| timeframe | string, may only be one of the specified values that show in the select box in the page. otherwise the select box will become blank <br> One of these only: `any, hour-1, hour-3, hour-6, hour-12, hour-24, day-7, day-30, day-90, day-365, custom` |
+| start | date-string of format yyyy-MM-dd. may only be used with timeframe=custom. must be before end date. <br> e.g. `2018-12-24` |
+| end | date-string of format yyyy-MM-dd. may only be used with timeframe=custom. must be after start date. <br> e.g. `2018-12-26` |
+| pages | integer, may only be one of the specified values that show in the select box in the page. otherwise the select box will become blank <br> One of these only: `1, 2, 3, 5, 7, 15` |
+| live | boolean `true` or `false` |
+| creativeCommons | boolean `true` or `false` |
+| hd | boolean `true` or `false` |
+| embeddable | boolean `true` or `false` |
+| syndicated | boolean `true` or `false` |
+
+Example(s)
+
+- https://mattw.io/youtube-geofind/topic?keywords=hurricane&doSearch=true
+
+### Location page
+
+The following parameter(s) will work with just the location page `/youtube-geofind/location`
+
+| Parameter | Accepted values |
+| :---: | :--- |
+| location | string, comma separated latitude & longitude <br> e.g. `43.054098,-79.2281175` |
+| locationAddress | string, exactly like anything you could put into Google Maps <br> e.g. `the white house` |
+| radius | integer, may only be one of the specified values that show in the select box in the page. otherwise, the select box will become blank <br> One of these only:  `1, 2, 5, 10, 15, 20, 50, 100, 200, 500, 1000` |
+
+Example(s)
+
+- https://mattw.io/youtube-geofind/location?location=43.054098,-79.2281175&radius=2&doSearch=true
+- https://mattw.io/youtube-geofind/location?locationAddress=ohio&radius=1000&live=true&doSearch=true
+- https://mattw.io/youtube-geofind/location?locationAddress=the%20white%20house&radius=15&timeframe=day-30&doSearch=true
+- https://mattw.io/youtube-geofind/location?locationAddress=the%20white%20house&radius=15&timeframe=day-30&doSearch=true
+- https://mattw.io/youtube-geofind/location?locationAddress=the%20white%20house&radius=15&timeframe=custom&start=2018-05-01&end=2018-05-14&doSearch=true
+
+### All pages
+
+This parameter is shared by all page types.
+
+| Parameter | Accepted values |
+| :---: | :--- |
+| doSearch | boolean <br> `true` to click the page's submit button <br> `false` don't click submit, might as well just omit the parameter |
+
+All of the examples above use this single parameter.
