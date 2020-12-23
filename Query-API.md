@@ -1,5 +1,3 @@
-## Query API
-
 The tool provides a pseudo-api with query parameters that allow manipulation of the page elements so that you can share
 a search you made or implement a linked custom search from your own site/tool.
 
