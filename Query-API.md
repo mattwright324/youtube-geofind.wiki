@@ -21,7 +21,7 @@ topic `/youtube-geofind/topic` pages.
 | Parameter | Accepted values |
 | :---: | :--- |
 | keywords | string, keywords exactly like you could put into YouTube search |
-| sort | string, may only be one of the specified values that show in the select box in the page. otherwise the select box will become blank <br> One of these only: `date, relevance, viewCount, rating` |
+| sort | string, may only be one of the specified values that show in the select box in the page. otherwise the select box will become blank <br> One of these only: `date, rating, relevance, title, videoCount, viewCount` |
 | timeframe | string, may only be one of the specified values that show in the select box in the page. otherwise the select box will become blank <br> One of these only: `any, hour-1, hour-3, hour-6, hour-12, hour-24, day-7, day-30, day-90, day-365, custom` |
 | start | date-string of format yyyy-MM-dd. may only be used with timeframe=custom. must be before end date. <br> e.g. `2018-12-24` |
 | end | date-string of format yyyy-MM-dd. may only be used with timeframe=custom. must be after start date. <br> e.g. `2018-12-26` |
