@@ -31,8 +31,6 @@ topic `/youtube-geofind/topic` pages.
 | creativeCommons | boolean `true` or `false` |
 | hd | boolean `true` or `false` |
 | 3d | boolean `true` or `false` |
-| embeddable | boolean `true` or `false` |
-| syndicated | boolean `true` or `false` |
 
 Example(s)
 
