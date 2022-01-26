@@ -28,7 +28,7 @@ topic `/youtube-geofind/topic` pages.
 | timeframe | string, may only be one of the specified values that show in the select box in the page <br> One of these only: `any, hour-1, hour-3, hour-6, hour-12, hour-24, day-7, day-30, day-90, day-365, custom` |
 | start | RFC-3339 date-string of format yyyy-MM-ddThh:mm:ss. may only be used with timeframe=custom. must be before end date. <br> e.g. `2018-12-24` |
 | end | RFC-3339 date-string of format yyyy-MM-ddThh:mm:ss. may only be used with timeframe=custom. must be after start date. <br> e.g. `2018-12-26` |
-| pages | integer, may be  only be one of the specified values that show in the select box in the page <br> One of these only: `1, 2, 3, 4, 5,` |
+| pages | integer, may be  only be one of the specified values that show in the select box in the page <br> One of these only: `1, 2, 3, 4, 5` |
 | live | boolean `true` or `false` |
 | creativeCommons | boolean `true` or `false` |
 | hd | boolean `true` or `false` |
