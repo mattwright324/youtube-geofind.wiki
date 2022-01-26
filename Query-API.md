@@ -7,11 +7,11 @@ The following parameter(s) will work with just the channel page `/youtube-geofin
 
 | Parameter | Accepted values |
 | :---: | :--- |
-| channels | string, comma separated list of channel names or ids <br> e.g. <br>`UChirEOpgFCupRAk5etXqPaA` <br>`vicenews,UChirEOpgFCupRAk5etXqPaA,thesamlivecast` |
+| channels | string, comma separated list of channel url(s) or ids <br> e.g. <br>`UChirEOpgFCupRAk5etXqPaA` <br>`https://www.youtube.com/user/vicenews,https://www.youtube.com/channel/UChirEOpgFCupRAk5etXqPaA,https://www.youtube.com/user/thesamlivecast` |
 
 Example(s)
 
-- https://mattw.io/youtube-geofind/?channels=GP4YOU&doSearch=true
+- https://mattw.io/youtube-geofind/?channels=https%3A%2F%2Fwww.youtube.com%2Fchannel%2FUCYWJ32GJbOgtzU2uHh0OMCQ&doSearch=true
 
 ### Location & Topic pages
 
