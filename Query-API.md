@@ -21,7 +21,7 @@ topic `/youtube-geofind/topic` pages.
 | Parameter | Accepted values |
 | :---: | :--- |
 | keywords | string, keywords exactly like you could put into YouTube search |
-| sort | string, may only be one of the specified values that show in the select box in the page <br> One of these only: `date, rating, relevance, title, videoCount, viewCount` |
+| sort | string, may only be one of the specified values that show in the select box in the page <br> One of these only: `date, rating, relevance, title,  viewCount` |
 | relevanceLanguage | string, may only be one of the specified values that show in the select box in the page <br> Any ISO-639 language code that is available in the dropdown or `any`  |
 | safeSearch | string, may only be one of the specified values that show in the select box in the page <br> One of these only: `strict, moderate, none` |
 | duration | string, may only be one of the specified values that show in the select box in the page <br> One of these only: `any, short, medium, long`
