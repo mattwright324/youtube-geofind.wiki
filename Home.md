@@ -2,7 +2,7 @@ Welcome to the youtube-geofind wiki!
 
 ### How does this app work?
 
-The YouTube API search endpoint provides [location and radius parameters](https://developers.google.com/youtube/v3/docs/search/list#location). The map itself and other inputs make it easy to set and visualize the location coordinates and area radius that you want.
+The YouTube API search endpoint provides [location and radius parameters](https://developers.google.com/youtube/v3/docs/search/list#location). The map itself and other inputs in the app make it easy to set and visualize the location coordinates and area radius that you want.
 
 ### How accurate are the location values returned?
 
