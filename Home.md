@@ -14,7 +14,7 @@ It is also important to note that the coordinates do not necessarily mean that e
 
 ![Manhattan area in Google Maps](https://i.imgur.com/r55j98N.png)
 
-The returned location names may also be any valid name for a particular location be that localized for a certain language or alternate name. For example, these are all the same in reference to United States.
+The returned location names may also be any valid name for a particular location be that the language of the person specifying the location or alternate name. For example, these are all the same in reference to United States.
 
 ```
 37.09024, -95.712891 ≡ United States
