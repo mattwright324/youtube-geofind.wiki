@@ -13,3 +13,17 @@ It is important to note and as far as I know, the location on a video must be ma
 It is also important to note that the coordinates do not necessarily mean that exact position. The location may be at almost any scale, an actual address or point of interest, a town, city, zip code, state, country, and so on... almost anything that is valid in Google Maps. While they appear to have a specific coordinate it is more likely set for the generalized area. For example, a video that is set to `40.7830603, -73.9712488 ≡ Manhattan` is most likely not at the particular building where the Manhattan marker is located but in reference to somewhere in the entire [Manahattan area as visualized in Google Maps](https://www.google.com/maps/place/Manhattan,+New+York,+NY/@40.7957484,-74.0250726,11.83z).
 
 ![Manhattan area in Google Maps](https://i.imgur.com/r55j98N.png)
+
+The returned location names may also be any valid name for a particular location be that localized for a certain language or alternate name. For example, these are all the same in reference to United States.
+
+```
+37.09024, -95.712891 ≡ United States
+37.09024, -95.712891 ≡ USA
+37.09024, -95.712891 ≡ Соединенные Штаты Америки
+37.09024, -95.712891 ≡ États-Unis
+37.09024, -95.712891 ≡ Hoa Kỳ
+37.09024, -95.712891 ≡ Amerika Serikat
+37.09024, -95.712891 ≡ الولايات المتحدة
+37.09024, -95.712891 ≡ Yhdysvallat
+37.09024, -95.712891 ≡ សហរដ្ឋអាមេរិក
+```
