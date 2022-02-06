@@ -13,7 +13,7 @@ The existing search in YouTube's interface allows you to search by location but.
 - There is no radius and functions as though it isn't using one. The results are only for videos on that specific location name and nothing nearby.
 - Only has set timeframe options `Last hour`, `Today`, `This week`, `This month`, `This year`
 
-<img src="https://i.imgur.com/ZxiG6zB.png" width="700px">
+![](https://i.imgur.com/ZxiG6zB.png)
 
 YouTube Geofind allows you to...
 
@@ -26,13 +26,15 @@ YouTube Geofind allows you to...
 
 ### How accurate are the location values returned?
 
-It is important to note and as far as I know, the location on a video must be manually set via the YouTube Studio. Also as far as I know, it does not come from exif location tags on an uploaded video. The location must be a valid location with a name that you can find in Google Maps. The name of that location will be the displayed `locationDescription`. However, there are cases where the `locationDescription` is missing. I do not know for sure but I believe that they may have been valid Maps locations that no longer exist so only display coordinates. It may also be possible for some programs that integrate with YouTube to set these automatically though I am not aware of any currently. It is unlikely though as the API to set these fields [has been deprecated](https://developers.google.com/youtube/v3/docs/videos/insert) since [2017](https://developers.google.com/youtube/v3/revision_history#june-1,-2017).
+It is important to note and as far as I know, the location on a video must be manually set via the YouTube Studio and they do not come from exif location tags. The location must be a valid location with a name that you can find in Google Maps. The name of that location will be the displayed `locationDescription`. 
 
-![YouTube Studio input](https://i.imgur.com/JLDZxkd.png)
+However, there are cases where the `locationDescription` is missing. I do not know for sure but I believe that they may have been valid Maps locations that no longer exist so now only display coordinates. It may also be possible for some programs that integrate with YouTube to set these automatically though I am not aware of any currently. It is unlikely though as the API to set these fields [has been deprecated](https://developers.google.com/youtube/v3/docs/videos/insert) since [2017](https://developers.google.com/youtube/v3/revision_history#june-1,-2017).
+
+![](https://i.imgur.com/JLDZxkd.png)
 
 It is also important to note that the coordinates do not necessarily mean that exact position. The location may be at almost any scale, an actual address or point of interest, street, road, town, city, zip code, state, country, and so on... almost anything that is valid in Google Maps. While they appear to have a specific coordinate it is more likely set for the generalized area. For example, a video that is set to `40.7830603, -73.9712488 ≡ Manhattan` is most likely not at the particular building where the Manhattan marker is located but in reference to somewhere in the entire [Manahattan area as visualized in Google Maps](https://www.google.com/maps/place/Manhattan,+New+York,+NY/@40.7957484,-74.0250726,11.83z).
 
-![Manhattan area in Google Maps](https://i.imgur.com/r55j98N.png)
+![](https://i.imgur.com/r55j98N.png)
 
 The returned location names may also be any valid name for a particular location be that the language of the person specifying the location or alternate name. For example, these are all the same in reference to United States.
 
