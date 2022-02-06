@@ -20,6 +20,7 @@ YouTube Geofind allows you to...
 - Location input is separate from the keywords so you can filter location results.
 - Provides a radius so you can find videos at variable scale.
 - Visualize all the location results in a map.
+- Export all the results as CSV and JSON
 
 ### How accurate are the location values returned?
 
