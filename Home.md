@@ -4,6 +4,23 @@ Welcome to the youtube-geofind wiki!
 
 The YouTube API search endpoint provides [location and radius parameters](https://developers.google.com/youtube/v3/docs/search/list#location). The map and other inputs in this application make it easy to set and visualize the location coordinates and area radius that you want.
 
+### How is this different from YouTube's own location search?
+
+The existing search in YouTube's interface allows you to search by location but...
+
+- You must know the location name first, it goes in the keywords field, which also means you can't have any keywords while searching a point. 
+- There are often points that don't display in Google Maps that are invisibly there unless you search for it so it would be very difficult to find some videos without knowing the location name.
+- There is no radius and functions as though it isn't using one. The results are only for videos on that specific location name and nothing nearby.
+
+<img src="https://i.imgur.com/ZxiG6zB.png" width="700px">
+
+YouTube Geofind allows you to...
+
+- Search anywhere without knowing the name of the place first, simply move the location marker to the desired location.
+- Location input is separate from the keywords so you can filter location results.
+- Provides a radius so you can find videos at variable scale.
+- Visualize all the location results in a map.
+
 ### How accurate are the location values returned?
 
 It is important to note and as far as I know, the location on a video must be manually set via the YouTube Studio. Also as far as I know, it does not come from exif location tags on an uploaded video. The location must be a valid location with a name that you can find in Google Maps. The name of that location will be the displayed `locationDescription`. However, there are cases where the `locationDescription` is missing. I do not know for sure but I believe that they may have been valid Maps locations that no longer exist so only display coordinates. It may also be possible for some programs that integrate with YouTube to set these automatically though I am not aware of any currently. It is unlikely though as the API to set these fields [has been deprecated](https://developers.google.com/youtube/v3/docs/videos/insert) since [2017](https://developers.google.com/youtube/v3/revision_history#june-1,-2017).
