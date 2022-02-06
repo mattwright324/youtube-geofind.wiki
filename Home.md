@@ -11,6 +11,7 @@ The existing search in YouTube's interface allows you to search by location but.
 - You must know the location name first, it goes in the keywords field, which also means you can't have any keywords while searching a point. 
 - There are often points that don't display in Google Maps that are invisibly there unless you search for it so it would be very difficult to find some videos without knowing the location name.
 - There is no radius and functions as though it isn't using one. The results are only for videos on that specific location name and nothing nearby.
+- Only has set timeframe options `Last hour`, `Today`, `This week`, `This month`, `This year`
 
 <img src="https://i.imgur.com/ZxiG6zB.png" width="700px">
 
@@ -20,7 +21,8 @@ YouTube Geofind allows you to...
 - Location input is separate from the keywords so you can filter location results.
 - Provides a radius so you can find videos at variable scale.
 - Visualize all the location results in a map.
-- Export all the results as CSV and JSON
+- Provides more timeframe options and even has a very customizable after/before custom date and time option so you can search anytime in the past.
+- Export all the results as CSV and JSON.
 
 ### How accurate are the location values returned?
 
