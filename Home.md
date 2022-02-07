@@ -10,7 +10,7 @@ The existing search in YouTube's interface allows you to search by location but.
 
 - You must know the location name first, it goes in the keywords field, which also means you can't have any keywords while searching a point. 
 - There are often points that don't display in Google Maps that are invisibly there unless you search for it so it would be very difficult to find some videos without knowing the location name.
-- There is no radius and functions as though it isn't using one. The results are only for videos on that specific location name and nothing nearby.
+- There is no radius and functions as though it isn't using one. The results are only for videos on that specific location name and nothing nearby or within.
 - Only has set timeframe options `Last hour`, `Today`, `This week`, `This month`, `This year`
 
 ![](https://i.imgur.com/ZxiG6zB.png)
