@@ -15,4 +15,4 @@ There are potentially other operators but they don't seem useful or don't appear
 
 - The `+` operator doesn't seem to do anything
 - The `()` operator doesn't seem immediately useful. The result is the same whether or not you use them with OR `|` queries.
-- Feature filters don't seem to work anymore `, live`, `, hdr`, `, last hour`, `, channel`, etc. even though they are mentioned in other search operator guides.
+- Comma feature filters don't seem to work anymore `, live`, `, hdr`, `, last hour`, `, channel`, etc. even though they are mentioned in other search operator guides.
