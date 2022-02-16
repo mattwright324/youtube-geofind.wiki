@@ -1,5 +1,7 @@
 YouTube keyword search provides several operators that you can use to filter and refine results. These can be useful both when searching YouTube normally and when using [YouTube Geofind](https://mattw.io/youtube-geofind/location).
 
+You can mix most of these together with varying degrees of success. Some work best when sorting results by date, some work all the time, and sometimes results that don't seem to match the query still come back (e.g. title filters).
+
 | Operator | Example |
 | :---: | :--- |
 | OR `\|` | `cat\|kitten\|kitty\|"maine coon"` <br> `cat OR kitten OR kitty OR "maine coon"` |
