@@ -2,7 +2,7 @@ YouTube keyword search provides several operators that you can use to filter and
 
 | Operator | Example |
 | :---: | :--- |
-| OR `\|` | `cat\|kitten\|kitty\|maine coon` <br> `cat OR kitten OR kitty OR maine coon` |
+| OR `\|` | `cat\|kitten\|kitty\|"maine coon"` <br> `cat OR kitten OR kitty OR "maine coon"` |
 | Exact match `""` | `"a specific phrase of words"` |
 | Exclude `-` | `cat -birman` <br> `cat -birman -persian` multiple exclusions <br> `cat -"maine coon"` exclude phrase |
 | Number/Dollar (range) | `$100` <br> `$100..$500` A dollar amount between the two values <br> `1990..2001` A number between the two values |
