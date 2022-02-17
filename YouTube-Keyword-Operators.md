@@ -7,7 +7,7 @@ You can mix most of these together with varying degrees of success. Some work be
 | OR `\|` | `cat\|kitten\|kitty\|"maine coon"` <br> `cat OR kitten OR kitty OR "maine coon"` |
 | Exact match `""` | `"a specific phrase of words"` |
 | Exclude `-` | `cat -birman` <br> `cat -birman -persian` multiple exclusions <br> `cat -"maine coon"` exclude phrase |
-| Number/Dollar (range) | `$100` <br> `$100..$500` A dollar amount between the two values <br> `1990..2001` A number between the two values |
+| Number/Dollar (range) `#..#` | `$100` <br> `$100..$500` A dollar amount between the two values <br> `1990..2001` A number between the two values |
 | Title contains `intitle:` | `cat intitle:test` |
 | Title contains all `allintitle:` | `allintitle: cat test` <br> `allintitle: cat 2000..2020` |
 | Description contains `description:` | `cat description:test` |
