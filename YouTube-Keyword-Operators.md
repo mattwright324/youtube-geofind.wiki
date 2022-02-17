@@ -18,3 +18,11 @@ There are potentially other operators but they don't seem useful or don't appear
 - The `+` operator doesn't seem to do anything
 - The `()` operator doesn't seem immediately useful. The result is the same whether or not you use them with OR `|` queries.
 - Comma feature filters don't seem to work anymore `, live`, `, hdr`, `, last hour`, `, channel`, etc. even though they are mentioned in other search operator guides. Some appear to work at first but I believe its just adding that as a keyword instead of using it as a special filter.
+
+## Examples
+
+Some examples combining operators that can be cool.
+
+- `allintitle: DSC 0..9999` [Search](https://www.youtube.com/results?search_query=allintitle%3A+DSC+0..9999&sp=CAI%253D)
+- `allintitle: 20000000..20301231 vid|mp4|mov` [Search](https://www.youtube.com/results?search_query=allintitle%3A+20000000..20301231+vid%7Cmp4%7Cmov)
+- `allintitle: 1990..2022 01..31 jan|mar|apr|may|jun|jul|aug|sep|oct|nov|dec` [Search](https://www.youtube.com/results?search_query=allintitle%3A+1990..2022+01..31+jan%7Cmar%7Capr%7Cmay%7Cjun%7Cjul%7Caug%7Csep%7Coct%7Cnov%7Cdec&sp=CAI%253D)
