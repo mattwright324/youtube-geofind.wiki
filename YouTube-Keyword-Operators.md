@@ -30,7 +30,7 @@ Some examples combining operators that can be cool.
 
 ## Geofind Examples
 
-There are several examples available by clicking the `Random topic` button on the keywords input. Aside from those more general ones, listed below are more specific examples of world events/
+There are several examples available by clicking the `Random topic` button on the keywords input. Aside from those more general ones, listed below are more specific examples of world events.
 
 - [Ukraine-Russia Conflict (2022.02.21 - ?)](https://mattw.io/youtube-geofind/location?location=48.10032752908161,38.27526210937499&radius=185&keywords=donetsk%7Cluhansk%7Cwar%7Cputin%7Cdpr%7Cconflict%7C%D0%94%D0%BE%D0%BD%D0%B5%D1%86%D0%BA%7C%D0%B2%D0%BE%D0%B9%D0%BD%D0%B0%7C%D0%BA%D0%BE%D0%BD%D1%84%D0%BB%D0%B8%D0%BA%D1%82%7C%D0%9B%D1%83%D0%B3%D0%B0%D0%BD%D1%81%D0%BA%7Cdonbass%7C%D0%94%D0%BE%D0%BD%D0%B1%D0%B0%D1%81%D1%81&timeframe=custom&start=2022-02-20T05%3A00%3A00.000Z&end=2022-03-01T04%3A59%3A00.000Z&pages=5&doSearch=true)
 - [US-Canada Freedom Convoy (2022.01.22 - ?)](https://mattw.io/youtube-geofind/location?location=43.81068714375964,-76.99357981874999&radius=250&keywords=%22freedom%20convoy%22&timeframe=custom&start=2022-01-22T05%3A00%3A00.000Z&end=2022-03-01T04%3A59%3A00.000Z&pages=5&doSearch=true)
