@@ -19,7 +19,7 @@ There are potentially other operators but they don't seem useful or don't appear
 - The `()` operator doesn't seem immediately useful. The result is the same whether or not you use them with OR `|` queries.
 - Comma feature filters don't seem to work anymore `, live`, `, hdr`, `, last hour`, `, channel`, etc. even though they are mentioned in other search operator guides. Some appear to work at first but I believe its just adding that as a keyword instead of using it as a special filter.
 
-## Examples
+## General Examples
 
 Some examples combining operators that can be cool.
 
@@ -27,3 +27,11 @@ Some examples combining operators that can be cool.
 - Untitled videos `allintitle: IMG 0..9999` [Search](https://www.youtube.com/results?search_query=allintitle%3A+IMG+0..9999&sp=CAI%253D)
 - Untitled videos `allintitle: 20000101..20303131 vid|mp4|mov|mkv|win` [Search](https://www.youtube.com/results?search_query=allintitle%3A+20000101..20303131+vid%7Cmp4%7Cmov%7Cmkv%7Cwin&sp=CAI%253D)
 - Videos likely titled with a date `allintitle: 1990..2022 1..31 jan|mar|apr|may|jun|jul|aug|sep|oct|nov|dec` [Search](https://www.youtube.com/results?search_query=allintitle%3A+1990..2022+1..31+jan%7Cmar%7Capr%7Cmay%7Cjun%7Cjul%7Caug%7Csep%7Coct%7Cnov%7Cdec)
+
+# Geofind Examples
+
+Some examples of world events.
+
+- [Ukraine-Russia Conflict (2022.02.21 - ?)](https://mattw.io/youtube-geofind/location?location=48.10032752908161,38.27526210937499&radius=185&keywords=donetsk%7Cluhansk%7Cwar%7Cputin%7Cdpr%7Cconflict%7C%D0%94%D0%BE%D0%BD%D0%B5%D1%86%D0%BA%7C%D0%B2%D0%BE%D0%B9%D0%BD%D0%B0%7C%D0%BA%D0%BE%D0%BD%D1%84%D0%BB%D0%B8%D0%BA%D1%82%7C%D0%9B%D1%83%D0%B3%D0%B0%D0%BD%D1%81%D0%BA%7Cdonbass%7C%D0%94%D0%BE%D0%BD%D0%B1%D0%B0%D1%81%D1%81&timeframe=custom&start=2022-02-20T05%3A00%3A00.000Z&end=2022-03-01T04%3A59%3A00.000Z&pages=5&doSearch=true)
+- [US-Canada Freedom Convoy (2022.01.22 - ?)](https://mattw.io/youtube-geofind/location?location=43.81068714375964,-76.99357981874999&radius=250&keywords=%22freedom%20convoy%22&timeframe=custom&start=2022-01-22T05%3A00%3A00.000Z&end=2022-03-01T04%3A59%3A00.000Z&pages=5&doSearch=true)
+- [Jan 6th Capitol Attack (2021.01.06)](https://mattw.io/youtube-geofind/location?location=38.9071923,-77.0368707&radius=5&keywords=%22jan%206th%22%7C%22trump%20rally%22%7Cprotest%7Cseige%7Cviolence%7Cattack&timeframe=custom&start=2021-01-01T05%3A00%3A00.000Z&end=2021-02-01T04%3A59%3A00.000Z&pages=5&doSearch=true)
