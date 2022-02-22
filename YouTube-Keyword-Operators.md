@@ -28,7 +28,7 @@ Some examples combining operators that can be cool.
 - Untitled videos `allintitle: 20000101..20303131 vid|mp4|mov|mkv|win` [Search](https://www.youtube.com/results?search_query=allintitle%3A+20000101..20303131+vid%7Cmp4%7Cmov%7Cmkv%7Cwin&sp=CAI%253D)
 - Videos likely titled with a date `allintitle: 1990..2022 1..31 jan|mar|apr|may|jun|jul|aug|sep|oct|nov|dec` [Search](https://www.youtube.com/results?search_query=allintitle%3A+1990..2022+1..31+jan%7Cmar%7Capr%7Cmay%7Cjun%7Cjul%7Caug%7Csep%7Coct%7Cnov%7Cdec)
 
-# Geofind Examples
+## Geofind Examples
 
 Some examples of world events.
 
