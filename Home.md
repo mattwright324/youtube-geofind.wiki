@@ -58,5 +58,5 @@ The application itself is hosted on GitHub Pages which is free and there is no c
 
 While there may be better mapping and geocoding alternatives, I think there is some value in using Google Maps as the YouTube video location data comes from valid Maps locations and data. There are often named 'places' that are in Maps but are not necessarily in OSM or Mapbox. Location placement may also be different and can have some impact on results depending on what is inside the radius.
 
-<img src="https://i.imgur.com/U4TK9S3.png" width="700px">
+<img src="https://i.imgur.com/VGkt22E.png" width="700px">
 
