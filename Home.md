@@ -54,9 +54,11 @@ The returned location names may also be any valid name for a particular location
 
 ### Does this cost anything to run?
 
-The application itself is hosted on GitHub Pages which is free and there is no cost for using the YouTube API. However, there is currently some variable cost in using the Google Maps API and its geocoding service depending on traffic and how particular users use the application. Most often months are free while others may be a lot. You may donate if you'd like to: https://www.paypal.me/mattwright324
+The application itself is hosted on GitHub Pages which is free and there is no cost for using the YouTube API. However, there is cost in the mapping and geocoding services used. For ~5 years, I have been using Google Maps until the application was abused causing me ~$1400 in unexpected Google Maps API billing. Since April 2023, this application is now using Mapbox as the primary mapping and geocoding service which should be significantly cheaper.
 
-While there may be better mapping and geocoding alternatives, I think there is some value in using Google Maps as the YouTube video location data comes from valid Maps locations and data. There are often named 'places' that are in Maps but are not necessarily in OSM or Mapbox. Location placement may also be different and can have some impact on results depending on what is inside the radius.
+You may donate if you'd like to: https://www.paypal.me/mattwright324
 
-<img src="https://i.imgur.com/VGkt22E.png" width="700px">
+Google Maps prior to switching to Mapbox:
+
+<img src="https://i.imgur.com/Ei07TsL.png" width="700px">
 
