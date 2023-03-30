@@ -19,6 +19,8 @@ There are potentially other operators but they don't seem useful or don't appear
 - The `()` operator doesn't seem immediately useful. The result is the same whether or not you use them with OR `|` queries.
 - Comma feature filters don't seem to work anymore `, live`, `, hdr`, `, last hour`, `, channel`, etc. even though they are mentioned in other search operator guides. Some appear to work at first but I believe its just adding that as a keyword instead of using it as a special filter.
 
+Also, if searching for something in countries of different language(s), try [translating](https://translate.google.com/) words and phrases of what you are searching for as alternate versions in an OR query.
+
 ## General Examples
 
 Some examples combining operators that can be cool.
